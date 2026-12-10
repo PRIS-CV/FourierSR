@@ -1,6 +1,6 @@
 # FourierSR: A Fourier Token-based Plugin for Efficient Image Super-Resolution
 
-### [Paper (ArXiv)](https://arxiv.org/pdf/2503.10043) | [Paper (IEEE)]() | [Supplementary Material](https://drive.google.com/file/d/1f8HkDjl8Hu0rxLFMLW7TzeqKzdQjhpLr/view?usp=sharing)
+### [Paper (ArXiv)](https://arxiv.org/pdf/2503.10043) | [Paper (IEEE)](https://ieeexplore.ieee.org/document/11355741) | [Supplementary Material](https://drive.google.com/file/d/1f8HkDjl8Hu0rxLFMLW7TzeqKzdQjhpLr/view?usp=sharing)
 
 ---
 ## Contents
@@ -54,6 +54,7 @@ Pretrained models can be found in <a href="https://drive.google.com/file/d/1Vmsm
 
 ```
 ###  As EDSR as a sample  ###
+cd src
 
 # For X2
 python3 main.py --model edsr_fre --scale 2 --patch_size 96 --extra_loss --save Offical_EDSRfrex2
@@ -69,6 +70,7 @@ python3 main.py --model edsr_fre --scale 4 --patch_size 192 --extra_loss --save 
 
 ```
 ###  As EDSR-FourierSR as a sample  ###
+cd src
 
 # For X2
 python3 main.py --model edsr_fre --scale 2 --data_test Set5+Set14+B100+Urban100+Manga109 --save_results --save test_results/EDSRfrex2_results --pre_train ../experiment/Offical_EDSRfrex2/edsr_fre_x2.pt
@@ -84,10 +86,13 @@ python3 main.py --model edsr_fre --scale 4 --data_test Set5+Set14+B100+Urban100+
 If this work is helpful for your research, please consider citing the following BibTeX entry.
 ```
 @article{li2026fouriersr,
-  title={FourierSR: A Fourier Token-based Plugin for Efficient Image Super-Resolution},
+  title={Fouriersr: A fourier token-based plugin for efficient image super-resolution},
   author={Li, Wenjie and Guo, Heng and Hou, Yuefeng and Ma, Zhanyu},
   journal={IEEE Transactions on Image Processing},
-  year={2026}
+  volume={35},
+  pages={732--742},
+  year={2026},
+  publisher={IEEE}
 }
 ```
 
